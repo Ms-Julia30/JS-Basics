@@ -24,13 +24,15 @@ in a few lines
 
 // 1.., a...z, A...Z, _, $, 0...9 (Not at the beginning)
 
-
+/*
 
 let userName = 'John Smith';
 console.log(userName);
 userName = 1;
 console.log(userName);
+*/
 
+/*
 const constValue = 10;
 
 // const value CANNOT be changed
@@ -144,7 +146,9 @@ console.log(Math.pow(4,2)); // 10 to the power of 2
 // 2 * PI * r 
 // r = radius
 // Find the length of the circle using a radius 10
+*/
 
+/*
 const r = 10;
 const l = 2 * Math.PI * r;
 console.log(l);
@@ -163,6 +167,7 @@ console.log(greeting + yourAge + ' years old');
 */
 // Short operations +=, *=, -=, /=, %=, **=
 
+/*
 let sum = 5;
 sum = sum + 5; // sum += 5
 console.log(sum);
@@ -185,4 +190,126 @@ const v = ++w; // Postfix form
 console.log(w);
 
 // The same will be with x-- and --x
+
+// Set two numbers and show their sum
+
+/*
+const a1 = prompt('Enter first number');
+const a2 = prompt('Enter second number');
+const aSum = a1 + a2;
+console.log(a1);
+console.log(a2);
+console.log(aSum);
+*/
+// It will show concatenation because prompt returns a string. How to make it to return a Number? See below
+/*
+const b1 = prompt('Enter first number');
+const b2 = prompt('Enter second number');
+const bSum = Number(b1) + Number(b2);
+console.log(bSum);
+*/
+// Types
+
+/*
+const c1 = Number('10');
+console.log(c1);
+
+const d1 = Number(null);
+console.log(d1);
+
+const e1 = String(200);
+console.log(e1);
+
+// Create two numbers and show their sum as a result
+// Long version
+/*
+const f1 = prompt('Enter first number');
+const performedF1 = Number(f1);
+console.log(f1);
+
+const f2 = prompt('Enter second number');
+const performedF2 = Number(f2);
+console.log(f2);
+
+const fSum = Number(f1) + Number(f2);
+console.log(fSum);
+*/
+
+// Short version
+
+/*
+const f1 = Number(prompt('Enter first number'));
+const f2 = Number(prompt('Enter second number'));
+const fSum = f1 + f2;
+console.log(fSum);
+*/
+// Instead of the word Number we can use the sign + before prompt
+
+/*
+
+const g1 = +prompt('Enter first number');
+const g2 = +prompt('Enter second number');
+const g3 = +prompt('Enter third number');
+const gSum = g1 * g2 * g3;
+console.log(gSum);
+*/
+
+// HomeWork
+
+//1) Створіть дві змінні a  та b. Виведіть у консоль результат їх множення.
+
+const a = 5;
+const b = 10;
+const multiplicationResult = a * b;
+console.log(multiplicationResult);
+
+// 2) Створіть дві змінні c  та d. Виведіть у консоль результат ділення першого на друге.
+
+const c = 10;
+const d = 2;
+const divisionResult = c / d;
+console.log(divisionResult);
+
+// 3) Створіть дві змінні e  та f. Виведіть у консоль результат додавання.
+
+const e = 10;
+const f = 5;
+const additionResult = e + f;
+console.log(additionResult);
+
+// 4) Визначте змінні зі значеннями 11, true, "java script", "100"  і виведіть їх в консоль.
+
+const var1 = 11;
+const var2 = true;
+const var3 = "java script";
+const var4 = "100";
+
+console.log(typeof var1);
+console.log(typeof var2);
+console.log(typeof var3);
+console.log(typeof var4);
+
+/* 5) *Переробіть наведений код так, щоб у ньому використовувалися операції +=, -=, *=, /=, ++, --
+let num = 1;
+num = num + 11;
+num = num – 11;
+num = num * 11;
+num = num / 11;
+num = num + 1;
+num = num – 1;
+*/
+
+let num = 1;
+num += 11;
+num -= 11;
+num *= 11;
+num /= 11;
+num++;
+num--;
+console.log(num);
+
+/* Завдання на введення/виведення (вводити з допомогою prompt, виводити з допомогою alert або console.log або на сторінку):
+
+1) Запитати число у користувача, піднести його до квадрату і вивести результат.
+*/
 
