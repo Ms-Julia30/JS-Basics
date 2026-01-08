@@ -313,3 +313,36 @@ console.log(num);
 1) Запитати число у користувача, піднести його до квадрату і вивести результат.
 */
 
+const w = +prompt('Enter a number to square it');
+const squaredResult = w ** 2;
+console.log(squaredResult);
+
+/*
+2) Вивести середнє арифметичне двох чисел. Числа запитувати у користувача
+*/
+
+const num1 = +prompt('Enter first number');
+const num2 = +prompt('Enter second number');
+const averageResult = (num1 + num2) / 2;
+console.log(averageResult);
+
+/*
+3) Перевести кількість хвилин на секунди та вивести результат. Число хвилин запитувати у користувача. 
+*/
+
+const minutes = +prompt('Enter number of minutes to convert it to seconds');
+const seconds = minutes * 60;
+console.log(seconds);
+
+/*
+4) Створіть змінну greeting зі значенням 'Hello,' і оголосіть змінну userName. Запитайте ім'я користувача та внесіть це значення у змінну userName. Виведіть повідомлення з привітанням, наприклад, 'Hello, Vasya!'. (згадайте про конкатенацію). 
+*Додайте в розмітку отриманий рядок в елемент p.
+*/
+
+const greeting = 'Hello, ';
+let userName = prompt('What is your name?');
+usernameResult = greeting + userName + '!';
+console.log(usernameResult);
+
+const outputElement = document.getElementById('output');
+outputElement.textContent = usernameResult;
